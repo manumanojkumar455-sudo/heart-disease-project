@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% block title %}Home — Heart Disease Prediction{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>Revolutionizing <span>Heart Disease</span> Prediction</h1>
+    <p>Using advanced Machine Learning algorithms to detect heart disease early
+       with up to 97% accuracy — saving lives through technology.</p>
+    <a href="/predict" class="btn">🔍 Start Prediction</a>
+    <a href="/about" class="btn btn-outline">Learn More</a>
+</section>
+
+<!-- STATS SECTION -->
+<div class="stats-section">
+    <div class="stats-grid">
+        <div class="stat-item">
+            <h2><span class="counter" data-target="97">0</span>%</h2>
+            <p>Model Accuracy</p>
+        </div>
+        <div class="stat-item">
+            <h2><span class="counter" data-target="17">0</span>M+</h2>
+            <p>Deaths Annually from Heart Disease</p>
+        </div>
+        <div class="stat-item">
+            <h2><span class="counter" data-target="3">0</span></h2>
+            <p>ML Algorithms Used</p>
+        </div>
+        <div class="stat-item">
+            <h2><span class="counter" data-target="13">0</span></h2>
+            <p>Medical Features Analyzed</p>
+        </div>
+    </div>
+</div>
+
+<!-- FEATURES SECTION -->
+<div class="section">
+    <h2 class="section-title">Why <span>HeartAI</span>?</h2>
+    <p class="section-subtitle">Our ML-powered system offers advantages over traditional diagnosis</p>
+    <div class="divider"></div>
+
+    <div class="cards-grid">
+        <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Instant Results</h3>
+            <p>Get heart disease risk prediction in seconds — no lengthy procedures required.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>High Accuracy</h3>
+            <p>Our Random Forest model achieves up to 97% accuracy using the UCI dataset.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🔬</div>
+            <h3>Advanced ML</h3>
+            <p>Uses SMOTE data balancing and feature selection for reliable predictions.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Easy to Use</h3>
+            <p>Simple form-based input. No medical expertise needed to use the system.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🏥</div>
+            <h3>Clinical Insights</h3>
+            <p>Analyzes 13 key medical parameters for a comprehensive risk assessment.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Early Detection</h3>
+            <p>Early-stage detection enables preventive care and better health outcomes.</p>
+        </div>
+    </div>
+</div>
+
+<!-- HOW IT WORKS SECTION -->
+<div style="background:#fff; padding:80px 30px;">
+    <div class="section" style="padding:0;">
+        <h2 class="section-title">How <span>It Works</span></h2>
+        <p class="section-subtitle">Three simple steps to get your heart health assessment</p>
+        <div class="divider"></div>
+
+        <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="card" style="border-top-color: #3498db;">
+                <div class="card-icon">📝</div>
+                <h3>Step 1: Enter Data</h3>
+                <p>Fill in your medical parameters like age, cholesterol, blood pressure, etc.</p>
+            </div>
+            <div class="card" style="border-top-color: #9b59b6;">
+                <div class="card-icon">🤖</div>
+                <h3>Step 2: ML Analysis</h3>
+                <p>Our Random Forest model analyzes your data using 100 decision trees.</p>
+            </div>
+            <div class="card" style="border-top-color: #2ed573;">
+                <div class="card-icon">📊</div>
+                <h3>Step 3: Get Result</h3>
+                <p>Receive your risk level — High Risk or Low Risk — with probability score.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CTA SECTION -->
+<div style="background: linear-gradient(135deg,#e94560,#c62a47);
+            color:white; text-align:center; padding:80px 30px;">
+    <h2 style="font-size:2.2rem; margin-bottom:15px;">
+        Ready to Check Your Heart Health?
+    </h2>
+    <p style="font-size:1.1rem; opacity:0.9; margin-bottom:30px;">
+        It takes less than 2 minutes. Get your personalized risk assessment now.
+    </p>
+    <a href="/predict" class="btn"
+       style="background:white; color:#e94560; font-weight:700;">
+        🚀 Take the Assessment
+    </a>
+</div>
+
+{% endblock %}

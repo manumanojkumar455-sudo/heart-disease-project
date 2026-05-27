@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+{% block title %}Predict — Heart Disease{% endblock %}
+
+{% block content %}
+
+<div style="background: linear-gradient(135deg,#1a1a2e,#16213e);
+            color:white; text-align:center; padding:60px 30px;">
+    <h1 style="font-size:2.5rem;">Heart Disease <span style="color:#e94560;">Risk Predictor</span></h1>
+    <p style="color:#aaa; margin-top:10px; font-size:1.1rem;">
+        Fill in your medical parameters below for an instant AI-powered assessment
+    </p>
+</div>
+
+<div style="max-width:950px; margin:40px auto; padding:0 20px;">
+    <div class="predict-section">
+
+        <div class="divider"></div>
+
+        <!-- PREDICTION FORM -->
+        <form action="/result" method="POST" class="predict-form">
+            <div class="form-grid">
+
+                <!-- Age -->
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" name="age" placeholder="e.g. 52"
+                           min="1" max="120" required>
+                    <span class="hint">Patient age in years</span>
+                </div>
+
+                <!-- Sex -->
+                <div class="form-group">
+                    <label>Sex</label>
+                    <select name="sex" required>
+                        <option value="">Select...</option>
+                        <option value="1">Male</option>
+                        <option value="0">Female</option>
+                    </select>
+                    <span class="hint">Biological sex</span>
+                </div>
+
+                <!-- Chest Pain Type -->
+                <div class="form-group">
+                    <label>Chest Pain Type</label>
+                    <select name="cp" required>
+                        <option value="">Select...</option>
+                        <option value="0">Typical Angina (0)</option>
+                        <option value="1">Atypical Angina (1)</option>
+                        <option value="2">Non-Anginal Pain (2)</option>
+                        <option value="3">Asymptomatic (3)</option>
+                    </select>
+                    <span class="hint">Type of chest pain experienced</span>
+                </div>
+
+                <!-- Resting Blood Pressure -->
+                <div class="form-group">
+                    <label>Resting Blood Pressure</label>
+                    <input type="number" name="trestbps"
+                           placeholder="e.g. 130" min="80" max="250" required>
+                    <span class="hint">In mm Hg on admission</span>
+                </div>
+
+                <!-- Cholesterol -->
+                <div class="form-group">
+                    <label>Cholesterol</label>
+                    <input type="number" name="chol"
+                           placeholder="e.g. 250" min="100" max="600" required>
+                    <span class="hint">Serum cholesterol in mg/dl</span>
+                </div>
+
+                <!-- Fasting Blood Sugar -->
+                <div class="form-group">
+                    <label>Fasting Blood Sugar</label>
+                    <select name="fbs" required>
+                        <option value="">Select...</option>
+                        <option value="1">Greater than 120 mg/dl (Yes)</option>
+                        <option value="0">Less than 120 mg/dl (No)</option>
+                    </select>
+                    <span class="hint">Fasting blood sugar level</span>
+                </div>
+
+                <!-- Resting ECG -->
+                <div class="form-group">
+                    <label>Resting ECG Results</label>
+                    <select name="restecg" required>
+                        <option value="">Select...</option>
+                        <option value="0">Normal (0)</option>
+                        <option value="1">ST-T Wave Abnormality (1)</option>
+                        <option value="2">Left Ventricular Hypertrophy (2)</option>
+                    </select>
+                    <span class="hint">Resting electrocardiographic results</span>
+                </div>
+
+                <!-- Max Heart Rate -->
+                <div class="form-group">
+                    <label>Max Heart Rate Achieved</label>
+                    <input type="number" name="thalach"
+                           placeholder="e.g. 150" min="60" max="250" required>
+                    <span class="hint">Maximum heart rate in bpm</span>
+                </div>
+
+                <!-- Exercise Induced Angina -->
+                <div class="form-group">
+                    <label>Exercise Induced Angina</label>
+                    <select name="exang" required>
+                        <option value="">Select...</option>
+                        <option value="1">Yes</option>
+                        <option value="0">No</option>
+                    </select>
+                    <span class="hint">Chest pain during exercise</span>
+                </div>
+
+                <!-- ST Depression -->
+                <div class="form-group">
+                    <label>ST Depression (Oldpeak)</label>
+                    <input type="number" name="oldpeak" step="0.1"
+                           placeholder="e.g. 1.5" min="0" max="10" required>
+                    <span class="hint">ST depression induced by exercise</span>
+                </div>
+
+                <!-- Slope -->
+                <div class="form-group">
+                    <label>Slope of ST Segment</label>
+                    <select name="slope" required>
+                        <option value="">Select...</option>
+                        <option value="0">Upsloping (0)</option>
+                        <option value="1">Flat (1)</option>
+                        <option value="2">Downsloping (2)</option>
+                    </select>
+                    <span class="hint">Slope of peak exercise ST segment</span>
+                </div>
+
+                <!-- CA -->
+                <div class="form-group">
+                    <label>Number of Major Vessels (CA)</label>
+                    <select name="ca" required>
+                        <option value="">Select...</option>
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                    <span class="hint">Colored by fluoroscopy</span>
+                </div>
+
+                <!-- Thal -->
+                <div class="form-group">
+                    <label>Thalassemia (Thal)</label>
+                    <select name="thal" required>
+                        <option value="">Select...</option>
+                        <option value="0">Normal (0)</option>
+                        <option value="1">Fixed Defect (1)</option>
+                        <option value="2">Reversible Defect (2)</option>
+                        <option value="3">Unknown (3)</option>
+                    </select>
+                    <span class="hint">Blood disorder type</span>
+                </div>
+
+            </div><!-- end form-grid -->
+
+            <div class="form-submit">
+                <button type="submit" class="btn-predict">
+                    🔍 Analyze My Heart Health
+                </button>
+                <p style="margin-top:15px; color:#999; font-size:0.85rem;">
+                    ⚠️ For educational purposes only. Consult a doctor for medical advice.
+                </p>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

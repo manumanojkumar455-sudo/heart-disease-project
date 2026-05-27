@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block title %}About — Heart Disease Prediction{% endblock %}
+
+{% block content %}
+
+<div class="about-hero">
+    <h1>About This <span style="color:#e94560;">Project</span></h1>
+    <p>Understanding the problem and our ML-based solution</p>
+</div>
+
+<!-- PROBLEM SECTION -->
+<div class="section">
+    <h2 class="section-title">The <span>Critical Problem</span></h2>
+    <div class="divider"></div>
+
+    <div class="cards-grid">
+        <div class="card">
+            <div class="card-icon">💔</div>
+            <h3>Leading Global Killer</h3>
+            <p>Heart disease is the #1 cause of mortality worldwide, claiming
+               over 17 million lives annually according to WHO.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">⏰</div>
+            <h3>Early Detection is Vital</h3>
+            <p>Accurate, timely prediction enables preventive measures and
+               personalized healthcare interventions before it's too late.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📉</div>
+            <h3>Clinical Accuracy Gap</h3>
+            <p>Traditional clinical data analysis struggles to achieve
+               consistently high predictive accuracy across diverse populations.</p>
+        </div>
+    </div>
+</div>
+
+<!-- LIMITATIONS OF CURRENT SYSTEMS -->
+<div style="background:#fff; padding:80px 30px;">
+<div class="section" style="padding:0;">
+    <h2 class="section-title">Existing System <span>Limitations</span></h2>
+    <div class="divider"></div>
+
+    <div class="limitations-grid">
+        <div class="limitation-card">
+            <h4>⏳ Time-Consuming Diagnostics</h4>
+            <p>Traditional methods require lengthy procedures and cannot
+               provide real-time risk assessment for patients.</p>
+        </div>
+        <div class="limitation-card">
+            <h4>📡 No Continuous Monitoring</h4>
+            <p>Medical professionals cannot offer 24/7 supervision,
+               leaving high-risk patients uncovered between visits.</p>
+        </div>
+        <div class="limitation-card">
+            <h4>❌ Inconsistent Detection</h4>
+            <p>Variable accuracy in identifying early-stage heart disease
+               leads to missed or delayed diagnoses.</p>
+        </div>
+        <div class="limitation-card">
+            <h4>📊 Data Imbalance Issues</h4>
+            <p>Traditional ML approaches struggle with imbalanced datasets
+               where healthy patients outnumber diseased ones.</p>
+        </div>
+        <div class="limitation-card">
+            <h4>🔬 Limited Feature Use</h4>
+            <p>Conventional methods often overlook important biomarkers
+               that machine learning can effectively process.</p>
+        </div>
+        <div class="limitation-card">
+            <h4>💰 High Cost</h4>
+            <p>Advanced diagnostic tests are expensive and inaccessible
+               to patients in low-resource settings.</p>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- COMPARISON TABLE -->
+<div class="section">
+    <h2 class="section-title">Present vs <span>Proposed System</span></h2>
+    <div class="divider"></div>
+
+    <table class="comparison-table">
+        <thead>
+            <tr>
+                <th>❌ Present Technology</th>
+                <th>✅ Our Proposed System</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Relies on traditional diagnostic methods</td>
+                <td>Advanced ML feature selection (GA, RFEM, Information Gain)</td>
+            </tr>
+            <tr>
+                <td>Limited range of ML algorithms</td>
+                <td>State-of-the-art classifiers (Random Forest, XGBoost, PSO-ANN)</td>
+            </tr>
+            <tr>
+                <td>Struggles with data imbalance</td>
+                <td>Robust data balancing using SMOTE and USCOM</td>
+            </tr>
+            <tr>
+                <td>Suboptimal feature selection</td>
+                <td>Explainable AI integration for transparency</td>
+            </tr>
+            <tr>
+                <td>Inconsistent predictive accuracy</td>
+                <td>Superior accuracy (97%), sensitivity, and reliability</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}

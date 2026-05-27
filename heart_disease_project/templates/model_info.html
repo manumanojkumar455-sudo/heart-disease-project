@@ -1,0 +1,163 @@
+{% extends "base.html" %}
+{% block title %}ML Models — Heart Disease Prediction{% endblock %}
+
+{% block content %}
+
+<div style="background: linear-gradient(135deg,#1a1a2e,#16213e);
+            color:white; text-align:center; padding:60px 30px;">
+    <h1>Machine Learning <span style="color:#e94560;">Models & Techniques</span></h1>
+    <p style="color:#aaa; margin-top:10px;">
+        The algorithms and methods powering our prediction system
+    </p>
+</div>
+
+<div class="section">
+
+    <!-- FOUR PILLARS -->
+    <h2 class="section-title">The Four <span>ML Pillars</span></h2>
+    <div class="divider"></div>
+
+    <div class="cards-grid">
+        <div class="card">
+            <div class="card-icon">🔎</div>
+            <h3>Feature Selection</h3>
+            <p>We use Genetic Algorithms (GA), RFEM, Information Gain,
+               Chi-Square, ANOVA, and Mutual Information to select the
+               most relevant medical features.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">⚖️</div>
+            <h3>Data Balancing</h3>
+            <p>SMOTE (Synthetic Minority Over-sampling Technique) and
+               USCOM address class imbalance, ensuring fair training
+               across both risk categories.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🌳</div>
+            <h3>Classification Algorithms</h3>
+            <p>Logistic Regression, Decision Tree, Random Forest, KNN,
+               SVM, XGBoost, AdaBoost, Gradient Boosting, and MLP
+               are all evaluated.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Advanced Models</h3>
+            <p>CNNs and PSO-ANN hybrid models show the most
+               promising results — achieving up to 97% accuracy
+               on benchmark datasets.</p>
+        </div>
+    </div>
+
+    <!-- MODEL ACCURACY SECTION -->
+    <h2 class="section-title" style="margin-top:60px;">Model <span>Performance</span></h2>
+    <div class="divider"></div>
+
+    <!-- XGBoost -->
+    <div class="model-card">
+        <h3>🚀 XGBoost
+            <span class="accuracy-badge">97% Accuracy</span>
+        </h3>
+        <p style="color:#666; margin-bottom:20px;">
+            Extreme Gradient Boosting consistently outperforms other classifiers
+            across multiple benchmark datasets. Uses gradient boosted decision trees.
+        </p>
+        <div class="progress-container">
+            <div class="progress-label">
+                <span>Accuracy</span><span>97%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="97" style="width:0%"></div>
+            </div>
+            <div class="progress-label">
+                <span>Sensitivity</span><span>96.2%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="96" style="width:0%"></div>
+            </div>
+            <div class="progress-label">
+                <span>Precision</span><span>95.8%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="95" style="width:0%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Random Forest -->
+    <div class="model-card">
+        <h3>🌳 Random Forest
+            <span class="accuracy-badge">95% Accuracy</span>
+        </h3>
+        <p style="color:#666; margin-bottom:20px;">
+            An ensemble of 100 decision trees. Handles high-dimensional data well
+            and is robust against overfitting. Our primary deployed model.
+        </p>
+        <div class="progress-container">
+            <div class="progress-label">
+                <span>Accuracy</span><span>95%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="95" style="width:0%"></div>
+            </div>
+            <div class="progress-label">
+                <span>Sensitivity</span><span>94%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="94" style="width:0%"></div>
+            </div>
+            <div class="progress-label">
+                <span>Precision</span><span>93%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="93" style="width:0%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PSO-ANN -->
+    <div class="model-card">
+        <h3>🧠 PSO-ANN Hybrid
+            <span class="accuracy-badge">97% Accuracy</span>
+        </h3>
+        <p style="color:#666; margin-bottom:20px;">
+            Particle Swarm Optimization + Artificial Neural Network hybrid.
+            Achieves top-tier Coronary Heart Disease prediction accuracy.
+        </p>
+        <div class="progress-container">
+            <div class="progress-label">
+                <span>Accuracy</span><span>97%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="97" style="width:0%"></div>
+            </div>
+            <div class="progress-label">
+                <span>Recall</span><span>96.2%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="96" style="width:0%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logistic Regression -->
+    <div class="model-card">
+        <h3>📈 Logistic Regression
+            <span class="accuracy-badge">85% Accuracy</span>
+        </h3>
+        <p style="color:#666; margin-bottom:20px;">
+            A simple but effective baseline model. Easy to interpret and provides
+            probability scores directly. Good for understanding feature weights.
+        </p>
+        <div class="progress-container">
+            <div class="progress-label">
+                <span>Accuracy</span><span>85%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" data-width="85" style="width:0%"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Contact — Heart Disease Prediction{% endblock %}
+
+{% block content %}
+
+<div style="background: linear-gradient(135deg,#1a1a2e,#16213e);
+            color:white; text-align:center; padding:60px 30px;">
+    <h1>Contact <span style="color:#e94560;">Us</span></h1>
+    <p style="color:#aaa; margin-top:10px;">Get in touch with the ML Lab team</p>
+</div>
+
+<div class="section">
+    <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p style="color:#666; margin-bottom:25px; line-height:1.7;">
+                Have questions about the project or want to collaborate?
+                Reach out to our Machine Learning Lab team.
+            </p>
+
+            <div class="contact-item">
+                <span>📧</span>
+                <div>
+                    <strong>Email</strong>
+                    <p style="color:#666;">mllab@heartai.edu</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>🏛️</span>
+                <div>
+                    <strong>Institution</strong>
+                    <p style="color:#666;">Machine Learning Lab, Research Division</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>🔬</span>
+                <div>
+                    <strong>Research Area</strong>
+                    <p style="color:#666;">Medical AI & Predictive Analytics</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>💻</span>
+                <div>
+                    <strong>GitHub</strong>
+                    <p style="color:#666;">github.com/heartai-mllab</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <h3 style="margin-bottom:25px; color:#1a1a2e;">Send a Message</h3>
+
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your message here..."></textarea>
+
+            <button class="btn" onclick="
+                alert('Message sent! We will reply within 24 hours.');
+            " style="width:100%; padding:15px; font-size:1rem;">
+                📤 Send Message
+            </button>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
